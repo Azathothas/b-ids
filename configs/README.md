@@ -13,7 +13,7 @@ honestly old one.
 ⚠ **A cell comes from a run and a hole comes from a reading.**
 `formats/formats.md` carries the matrix itself.
 
-This build generated **100** snippet(s) and **200** hole
+This build generated **104** snippet(s) and **208** hole
 file(s), over these stacks:
 
 - `b-ids-emit`

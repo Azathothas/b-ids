@@ -26,6 +26,7 @@ This table carries the keys and the capture instant only. The handshake, the fra
 | chrome-157.0.8103.38-linux64-stable | Chrome | 157.0.8103.38 | stable | true | linux | x86_64 | 2026-11-04T13:01:29Z |
 | chrome-157.0.8103.50-linux64-stable | Chrome | 157.0.8103.50 | stable | true | linux | x86_64 | 2026-11-11T12:45:15Z |
 | chrome-157.0.8103.78-linux64-stable | Chrome | 157.0.8103.78 | stable | true | linux | x86_64 | 2026-11-12T15:25:54Z |
+| chrome-158.0.8127.107-linux64-stable | Chrome | 158.0.8127.107 | stable | true | linux | x86_64 | 2026-12-03T05:05:25Z |
 | chrome-158.0.8127.36-linux64-stable | Chrome | 158.0.8127.36 | stable | true | linux | x86_64 | 2026-11-18T14:02:42Z |
 | chrome-158.0.8127.88-linux64-stable | Chrome | 158.0.8127.88 | stable | true | linux | x86_64 | 2026-11-25T15:39:16Z |
 | chrome-151.0.7922.174-win64-stable | Chrome | 151.0.7922.174 | stable | true | windows | x86_64 | 2026-09-02T01:31:39Z |
@@ -39,6 +40,7 @@ This table carries the keys and the capture instant only. The handshake, the fra
 | chrome-157.0.8103.39-win64-stable | Chrome | 157.0.8103.39 | stable | true | windows | x86_64 | 2026-11-04T13:03:00Z |
 | chrome-157.0.8103.51-win64-stable | Chrome | 157.0.8103.51 | stable | true | windows | x86_64 | 2026-11-11T12:46:22Z |
 | chrome-157.0.8103.79-win64-stable | Chrome | 157.0.8103.79 | stable | true | windows | x86_64 | 2026-11-12T15:26:46Z |
+| chrome-158.0.8127.108-win64-stable | Chrome | 158.0.8127.108 | stable | true | windows | x86_64 | 2026-12-03T05:06:22Z |
 | chrome-158.0.8127.37-win64-stable | Chrome | 158.0.8127.37 | stable | true | windows | x86_64 | 2026-11-19T15:54:57Z |
 | chromium-152.0.7977.75-linux64-stable | Chromium | 152.0.7977.75 | stable | false | linux | x86_64 | 2026-09-04T14:14:01Z |
 | chromium-154.0.8037.92-linux64-stable | Chromium | 154.0.8037.92 | stable | false | linux | x86_64 | 2026-10-11T04:50:20Z |
