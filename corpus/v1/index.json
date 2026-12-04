@@ -109,6 +109,27 @@
       }
     },
     {
+      "id": "chrome-158.0.8127.107-linux64-for-testing",
+      "browser": "Chrome",
+      "version": "158.0.8127.107",
+      "channel": "for-testing",
+      "platform": "linux64",
+      "captured_at": "2026-12-04T06:44:18Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/for-testing/linux64/158.0.8127.107.json",
+        "sha256": "4eff2b867c09312bc66564ad92c0d614d6aaa9030bf547d42a56a48bceab18df",
+        "bytes": 16994
+      },
+      "hello": {
+        "path": "raw/v1/chrome/for-testing/linux64/158.0.8127.107.hello.hex",
+        "sha256": "0281cbadae0a073ceb00a79c811a08dfcf0a5d03fc88b5d134480518df183344",
+        "bytes": 3938
+      }
+    },
+    {
       "id": "chrome-151.0.7922.76-win64-for-testing",
       "browser": "Chrome",
       "version": "151.0.7922.76",
@@ -211,6 +232,27 @@
         "path": "raw/v1/chrome/for-testing/win64/156.0.8078.73.hello.hex",
         "sha256": "ff00df551d1cff22c645fc7bf2701b7d1c799c0aeb2a9b4ee1ac744b571aaf75",
         "bytes": 3938
+      }
+    },
+    {
+      "id": "chrome-158.0.8127.107-win64-for-testing",
+      "browser": "Chrome",
+      "version": "158.0.8127.107",
+      "channel": "for-testing",
+      "platform": "win64",
+      "captured_at": "2026-12-04T06:44:35Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/for-testing/win64/158.0.8127.107.json",
+        "sha256": "6eac220ddc63f8439454c39b52efb98f5bd164164bfaaeef870666a9beb7f4fb",
+        "bytes": 16779
+      },
+      "hello": {
+        "path": "raw/v1/chrome/for-testing/win64/158.0.8127.107.hello.hex",
+        "sha256": "e9d770b72d9fda5a0f07c1e5ef33d148bdbce441f439bec20fcb4a79ed50c04e",
+        "bytes": 3810
       }
     },
     {
@@ -865,6 +907,27 @@
       }
     },
     {
+      "id": "edge-158.0.4370.61-linux64-stable",
+      "browser": "Edge",
+      "version": "158.0.4370.61",
+      "channel": "stable",
+      "platform": "linux64",
+      "captured_at": "2026-12-04T06:44:41Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/edge/stable/linux64/158.0.4370.61.json",
+        "sha256": "ab2ce9ceca0f139c1b46b1adb4d36d8e1d8a2c88d516f5f43cc7272cbff2463e",
+        "bytes": 15930
+      },
+      "hello": {
+        "path": "raw/v1/edge/stable/linux64/158.0.4370.61.hello.hex",
+        "sha256": "4271bdace81188b77574c356651becb69cce72dcbbe8d0661a1b7a4b012a49e8",
+        "bytes": 3418
+      }
+    },
+    {
       "id": "firefox-154.0.1-linux64-stable",
       "browser": "Firefox",
       "version": "154.0.1",
@@ -970,6 +1033,27 @@
       }
     },
     {
+      "id": "firefox-161.0-linux64-stable",
+      "browser": "Firefox",
+      "version": "161.0",
+      "channel": "stable",
+      "platform": "linux64",
+      "captured_at": "2026-12-04T06:45:38Z",
+      "trust": "trust-store",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/firefox/stable/linux64/161.0.json",
+        "sha256": "53bcf6277cd85c33fb68ae2233e399a7a47800688640db7b96e24b6243bce6af",
+        "bytes": 14667
+      },
+      "hello": {
+        "path": "raw/v1/firefox/stable/linux64/161.0.hello.hex",
+        "sha256": "381d469b34756d3fabda0ec2e912e2895d12c3335aa41ec64d5fcf4fc8855ff7",
+        "bytes": 3738
+      }
+    },
+    {
       "id": "firefox-154.0.1-win64-stable",
       "browser": "Firefox",
       "version": "154.0.1",
@@ -1071,6 +1155,27 @@
       "hello": {
         "path": "raw/v1/firefox/stable/win64/159.0.hello.hex",
         "sha256": "afb294dd73217a9794d79b3f8932a16df271ff5b4476d846c73d1ff964deb8cb",
+        "bytes": 3738
+      }
+    },
+    {
+      "id": "firefox-160.0.1-win64-stable",
+      "browser": "Firefox",
+      "version": "160.0.1",
+      "channel": "stable",
+      "platform": "win64",
+      "captured_at": "2026-12-04T06:44:25Z",
+      "trust": "trust-store",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/firefox/stable/win64/160.0.1.json",
+        "sha256": "200adc434c13122795aa7fad7173dbb6d9b827f23744e884b0891b8801bf7d7f",
+        "bytes": 14709
+      },
+      "hello": {
+        "path": "raw/v1/firefox/stable/win64/160.0.1.hello.hex",
+        "sha256": "f0c7afe214dd8a1c3d709d6820f31eef16b2e1e4b6f5ecab44a4274dcde97ee4",
         "bytes": 3738
       }
     },
