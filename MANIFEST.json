@@ -2,8 +2,8 @@
   "schema": "corpus-publish/2",
   "license": "0BSD",
   "layout": "v1",
-  "generated_from": "4c1085afb3a133377600e06dded1360c4c560eb7a302b38c7575413194d08a26",
-  "profiles": 52,
+  "generated_from": "88056cc54943dec66f528cad74d4b7ef23501cb4f2cd62fb28d1dc84697ad408",
+  "profiles": 56,
   "artefacts": [
     {
       "path": "LICENSE",
@@ -360,6 +360,30 @@
       "derived": true
     },
     {
+      "path": "anchors/chrome-159.0.8154.58-linux64-stable.json",
+      "sha256": "9d76c3e254bc044f70b263b0359526193316c45d518af130e016035586d38564",
+      "bytes": 763,
+      "derived": true
+    },
+    {
+      "path": "anchors/chrome-159.0.8154.58-linux64.json",
+      "sha256": "9d76c3e254bc044f70b263b0359526193316c45d518af130e016035586d38564",
+      "bytes": 763,
+      "derived": true
+    },
+    {
+      "path": "anchors/chrome-159.0.8154.59-win64-stable.json",
+      "sha256": "3fecd4c5eb34ca8af575c49b0740aada091153e02ad10a91d67a4a8aac641285",
+      "bytes": 759,
+      "derived": true
+    },
+    {
+      "path": "anchors/chrome-159.0.8154.59-win64.json",
+      "sha256": "3fecd4c5eb34ca8af575c49b0740aada091153e02ad10a91d67a4a8aac641285",
+      "bytes": 759,
+      "derived": true
+    },
+    {
       "path": "anchors/chromium-152.0.7977.75-linux64-stable.json",
       "sha256": "9ffb07e64923bbea310b44b2155b5619dab0df9b0152e6f997ef0865cdf5e674",
       "bytes": 831,
@@ -385,7 +409,7 @@
     },
     {
       "path": "configs/README.md",
-      "sha256": "7bcbf3e9223712e97bad427720175cf4319decce556a47f0e36a315e52571753",
+      "sha256": "65dfada293db034e66583d6a770c311e25bbd3714fabcd4cad29f600a5a5e19a",
       "bytes": 941,
       "derived": true
     },
@@ -1218,6 +1242,42 @@
       "derived": true
     },
     {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/b-ids-emit.rs",
+      "sha256": "0be3b0dc9f6389e2c6d2e2911e1dcb5e390aff34311dae34337517af71178e6f",
+      "bytes": 4884,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/detect.conf",
+      "sha256": "9281533fa62dc3cbcd302ae3f45874cedbbf92a82718c5d709fef74cf4bae65c",
+      "bytes": 1014,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/h2.txt",
+      "sha256": "feb5bcbc3f6a0e8c58296a6be4d871a7f0ad3e1e8c523cbeea2bd5ca3e0108bd",
+      "bytes": 835,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/impit.txt",
+      "sha256": "7ae2a90f16cdf5622a73a798cc763927eb018f61cea67e131b39fe0dde49bb5d",
+      "bytes": 800,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/rustls.txt",
+      "sha256": "e26bdc7f05143269f9a56dc38e9350e483019be94d24ea58bf66a55a32353034",
+      "bytes": 1201,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/linux64/159.0.8154.58/utls.txt",
+      "sha256": "76ca595245d166142d282b1e2ec8a4a871d7f964a1b5a485484088a53b756a8b",
+      "bytes": 861,
+      "derived": true
+    },
+    {
       "path": "configs/chrome/stable/win64/151.0.7922.174/b-ids-emit.rs",
       "sha256": "855171eaf3616be76b8a60b8bd0b9bd071572ea5a73a0e2b70d8b2755bb78b6b",
       "bytes": 4498,
@@ -1686,6 +1746,42 @@
       "derived": true
     },
     {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/b-ids-emit.rs",
+      "sha256": "061977fe901a5c6659996c1d943c8d3b7d866ae44cd768354973bfda0292c029",
+      "bytes": 4816,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/detect.conf",
+      "sha256": "c3073a7bd5e5fd9fa5661ec025e6453cc08a44a2ca0741ed18f40fe1fe80d16c",
+      "bytes": 1010,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/h2.txt",
+      "sha256": "dfa8c253fafbbeb337315afffa08041ee7327384378d3cfdfcb3551fe7bfe6ee",
+      "bytes": 833,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/impit.txt",
+      "sha256": "d5e500eff0a4facad8e4784f3ec4dfcbeb55217037f383908481a35e9e265c1e",
+      "bytes": 798,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/rustls.txt",
+      "sha256": "769f6875fbf70073487e9d08c4589183bebd9daf26a5080b87bf253d7011879e",
+      "bytes": 1199,
+      "derived": true
+    },
+    {
+      "path": "configs/chrome/stable/win64/159.0.8154.59/utls.txt",
+      "sha256": "1249f261d729bb5cf798242f7ee3e3bc2f597b8f7848f49b7bd96f4b88cf4e91",
+      "bytes": 859,
+      "derived": true
+    },
+    {
       "path": "configs/chromium/stable/linux64/152.0.7977.75/b-ids-emit.rs",
       "sha256": "67097f0a56c0878ad283e162534c90c0ba769ece6a2175024a452c9af60ac7b6",
       "bytes": 4864,
@@ -2046,6 +2142,42 @@
       "derived": true
     },
     {
+      "path": "configs/firefox/stable/linux64/161.0/b-ids-emit.rs",
+      "sha256": "41b0c7ef4456616779241c29761d1ae95d356f41d7d032c177f2fd80cce397cf",
+      "bytes": 4682,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/linux64/161.0/detect.conf",
+      "sha256": "2425f8abfc01aa8ce123f51e49ec56c6218435e6b9e34685148b353f36652a95",
+      "bytes": 941,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/linux64/161.0/h2.txt",
+      "sha256": "182501867e2c51f7c91319dd55353115b038ca8fa37f56221767dc29f7dc8a55",
+      "bytes": 828,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/linux64/161.0/impit.txt",
+      "sha256": "827aec7ffd40a4209c110d17d8a9b8c258d1d7e87f59760beb65aefd08e03c6a",
+      "bytes": 793,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/linux64/161.0/rustls.txt",
+      "sha256": "933de23eeedb6e10b207d32d0c5814b2df112e70784a54d94fc42143dd18f79d",
+      "bytes": 1194,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/linux64/161.0/utls.txt",
+      "sha256": "bcd61e978e646a91c477d7118478acaf1cec0d2cf609b56a39934461afed968d",
+      "bytes": 854,
+      "derived": true
+    },
+    {
       "path": "configs/firefox/stable/win64/154.0.1/b-ids-emit.rs",
       "sha256": "b96af8958bdb4038ecafc9b5f3d60938c59a5e51106e27069b2167cf864c9f81",
       "bytes": 4688,
@@ -2262,6 +2394,42 @@
       "derived": true
     },
     {
+      "path": "configs/firefox/stable/win64/161.0/b-ids-emit.rs",
+      "sha256": "def17e14fd0a97f21209592f079d9b16f02ebb8b0a7f4751d0c7c8c7564ce616",
+      "bytes": 4678,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/win64/161.0/detect.conf",
+      "sha256": "cfe29cc3b7b0d2e51be22c9618d4d1a0854cf382c01ef24e057a685e0e267285",
+      "bytes": 937,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/win64/161.0/h2.txt",
+      "sha256": "7f28d7a726913b2cd3d3258dd4220bc829afe195786baf34147b9d1997563156",
+      "bytes": 826,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/win64/161.0/impit.txt",
+      "sha256": "377714b94c539c4e15e2afff7b88838a047a3f0e5e8513df8ffcf87855edc0d1",
+      "bytes": 791,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/win64/161.0/rustls.txt",
+      "sha256": "c32baa22b048ec070dd7b7f8324d37124667e484d3abda05b4ecf9e0d0cbca97",
+      "bytes": 1192,
+      "derived": true
+    },
+    {
+      "path": "configs/firefox/stable/win64/161.0/utls.txt",
+      "sha256": "149b212020213f6bbcad8c43c8493af7f76579d8a89359ad67215afecfffe526",
+      "bytes": 852,
+      "derived": true
+    },
+    {
       "path": "corpus/v1/chrome/for-testing/linux64/151.0.7922.76.json",
       "sha256": "a3954d6ac14799ced4af7b58e1b4d8ea7e8750fef2ff0171868f1278c32b2468",
       "bytes": 16194,
@@ -2400,6 +2568,12 @@
       "derived": false
     },
     {
+      "path": "corpus/v1/chrome/stable/linux64/159.0.8154.58.json",
+      "sha256": "51e649adf638ce520131632f63176bcb3b8cc1e7d8771b1be32d1f47a81109d3",
+      "bytes": 16952,
+      "derived": false
+    },
+    {
       "path": "corpus/v1/chrome/stable/win64/151.0.7922.174.json",
       "sha256": "7e552890738bdee26f3738fb6db6145842cc592823ec7bde47371f37c3adc31c",
       "bytes": 15732,
@@ -2478,6 +2652,12 @@
       "derived": false
     },
     {
+      "path": "corpus/v1/chrome/stable/win64/159.0.8154.59.json",
+      "sha256": "4d817d98c066ecd81b43b29221a7da6c09abad5ccbb91c89867d356b9742390c",
+      "bytes": 16877,
+      "derived": false
+    },
+    {
       "path": "corpus/v1/chromium/stable/linux64/152.0.7977.75.json",
       "sha256": "4b066b82de2d7361e24b9610a9a6038b9e2016f1ccc7f734831093dc2993472a",
       "bytes": 16950,
@@ -2538,6 +2718,12 @@
       "derived": false
     },
     {
+      "path": "corpus/v1/firefox/stable/linux64/161.0.json",
+      "sha256": "32e8b10d2e37aab1eec1f2f72b66a88d0c034d2cec3071fdfdef80090ffc9cde",
+      "bytes": 14667,
+      "derived": false
+    },
+    {
       "path": "corpus/v1/firefox/stable/win64/154.0.1.json",
       "sha256": "2d0a5d99e391250c4046016e510c1fb1c1d12f1514b45e3b20c9c172e4faaad0",
       "bytes": 14749,
@@ -2574,39 +2760,45 @@
       "derived": false
     },
     {
+      "path": "corpus/v1/firefox/stable/win64/161.0.json",
+      "sha256": "5c73dcef7a02ceefef91c8b90eb88dcf72dbe69461fd6eda2b6f85c95dd9f264",
+      "bytes": 14705,
+      "derived": false
+    },
+    {
       "path": "corpus/v1/index.json",
-      "sha256": "48114a4ab7d53b063a506add7d00b952684d07c84ba04a055c17de9decec98f3",
-      "bytes": 36953,
+      "sha256": "5ffc5bc8d68754a1201a78399a697e5f536b3fd0632379746e2163ff1bb51016",
+      "bytes": 39739,
       "derived": true
     },
     {
       "path": "corpus/v1/latest.json",
-      "sha256": "878829192b70caa8551e9abd5db24aa60bae73b9bd8d67f59fe3b19922f88ff1",
-      "bytes": 1193,
+      "sha256": "f8a193e0e34c3b24a8dbcb3210c393c58f27b38a6fba1acd915fadc9bb1ab0b5",
+      "bytes": 1189,
       "derived": true
     },
     {
       "path": "formats/corpus.csv",
-      "sha256": "e186874a52f19dff473b4abeed7f5962d269cbf2d9da5f46f6f81e47eae7824f",
-      "bytes": 5395,
+      "sha256": "36aea0904ceed3d93ac1ef234b22533cec9b86c084811b5080de12010c59484b",
+      "bytes": 5779,
       "derived": true
     },
     {
       "path": "formats/corpus.json",
-      "sha256": "bf4fc6df6ad92f587b2b803134f9a5a904995318a08ae4a61e76dcf428011cb0",
-      "bytes": 885074,
+      "sha256": "69aea847561e0fa35e4de9759b5cbae3c54ae128623d2f891abceb7562ce769a",
+      "bytes": 951039,
       "derived": true
     },
     {
       "path": "formats/corpus.md",
-      "sha256": "43302e8db1e57ca0859a158933de1926dd74dec0dd4866ea51d227c9328c1445",
-      "bytes": 6675,
+      "sha256": "900b4f07e2a33a5955a47e60af3957bdf9afeff94260c2f5b94bcf73f2a656cc",
+      "bytes": 7131,
       "derived": true
     },
     {
       "path": "formats/corpus.ndjson",
-      "sha256": "1ac5c0f5ae7a705f10f80a41e58639d6358cc211c8f1495eea7a8b322a0bfade",
-      "bytes": 696956,
+      "sha256": "5468339219f0b2a57fa8bb71ef8f06d4b9ccaf239f8d3cd8d12f7941f6f4561c",
+      "bytes": 748893,
       "derived": true
     },
     {
@@ -2617,26 +2809,26 @@
     },
     {
       "path": "formats/corpus.sql",
-      "sha256": "dfdd1d4cc16dd3ae51a32f3c3fab9cec4b3e9a66ef091cef3319d80e4c0c97b3",
-      "bytes": 705011,
+      "sha256": "4db5c010fb4e999a6330e25d4ba558d5136cd1f12735c4d7e4eb02bc9b57aac3",
+      "bytes": 757500,
       "derived": true
     },
     {
       "path": "formats/corpus.toml",
-      "sha256": "27d6537d71e839f759431aba13840dcfd73fdffd41462a87ddd7d755774db88e",
-      "bytes": 753284,
+      "sha256": "90102dda44dc7568cef42d6ceb6305da29154746464ad1c73853c7db4988630e",
+      "bytes": 809383,
       "derived": true
     },
     {
       "path": "formats/corpus.tsv",
-      "sha256": "a05c671cc0b10f8d61209e5a406634d30d62e8f00630e5a6c90577bdfaafbf35",
-      "bytes": 5395,
+      "sha256": "734e2c5518ee8ee9a31b61c0119e0759b399b115d022b8eb27d673b307b46218",
+      "bytes": 5779,
       "derived": true
     },
     {
       "path": "formats/corpus.yaml",
-      "sha256": "f073114d8a8aa1df5b09a8e783bbf7d989ebd4a499510c607d9c63b58a5c732c",
-      "bytes": 809540,
+      "sha256": "ddef9bf17d6502e715bbe6ce52a019b4b2a400521559fdd7ee1a5e0ed6076f71",
+      "bytes": 869853,
       "derived": true
     },
     {
@@ -2647,14 +2839,14 @@
     },
     {
       "path": "packages/js/corpus.json",
-      "sha256": "b6b2f96711e7f0b58608b581c9c9d422f18ba874ed6cfddb41281577c2a35077",
-      "bytes": 966554,
+      "sha256": "76d5cab89bde65b7cb0c22fd3946c36508522dac0d98265a880aa6c26162cdda",
+      "bytes": 1038493,
       "derived": true
     },
     {
       "path": "packages/js/corpus.mjs",
-      "sha256": "347c5e2db0a403028f23476f4747780fccdcb7426277f4747ebd37988c4a6931",
-      "bytes": 966651,
+      "sha256": "61f0688739898a17cbdee8ad6335e6667da9a59cf338f55899a981ff40c87005",
+      "bytes": 1038590,
       "derived": true
     },
     {
@@ -2665,7 +2857,7 @@
     },
     {
       "path": "packages/js/package.json",
-      "sha256": "e4c99f201df8386907dc61a191ff50a4ad3de26fdae2fee4d12dffcf116c6636",
+      "sha256": "5e666baf278bda46eb086802553f4129aa9130a18b51cfa24197ee633f9100c5",
       "bytes": 421,
       "derived": true
     },
@@ -2808,6 +3000,12 @@
       "derived": true
     },
     {
+      "path": "pcap/v1/chrome/stable/linux64/159.0.8154.58.pcapng",
+      "sha256": "680fe7458bcd20bef52bbfd0c0231b12779e03faf74a34e522bff946e5507751",
+      "bytes": 3128,
+      "derived": true
+    },
+    {
       "path": "pcap/v1/chrome/stable/win64/151.0.7922.174.pcapng",
       "sha256": "9cf2eb60e633c4d36e6c8c6fdbe383a1961320e1645e578c0f2ea0b8f399476a",
       "bytes": 2936,
@@ -2886,6 +3084,12 @@
       "derived": true
     },
     {
+      "path": "pcap/v1/chrome/stable/win64/159.0.8154.59.pcapng",
+      "sha256": "4e00f468e25a6da152525a16e4daa527dafd6d306e55f90a1a98988af394158d",
+      "bytes": 3096,
+      "derived": true
+    },
+    {
       "path": "pcap/v1/chromium/stable/linux64/152.0.7977.75.pcapng",
       "sha256": "684f2452c3b90165c1b4fa295920aeea18b2a378ca43cb4dd9fa74983c3fe300",
       "bytes": 3120,
@@ -2946,6 +3150,12 @@
       "derived": true
     },
     {
+      "path": "pcap/v1/firefox/stable/linux64/161.0.pcapng",
+      "sha256": "c88a42c911e0d308a8df832c1d7b914f1b6da0a9707d62acab9150683e76e12b",
+      "bytes": 3032,
+      "derived": true
+    },
+    {
       "path": "pcap/v1/firefox/stable/win64/154.0.1.pcapng",
       "sha256": "50d157d12d942706c15e172fb46508e0f5173bf384eee6797c34f4f9eec603c8",
       "bytes": 3032,
@@ -2978,6 +3188,12 @@
     {
       "path": "pcap/v1/firefox/stable/win64/160.0.pcapng",
       "sha256": "6a3438a5710de34e2de0a3cd1589b2f5ffb381f5ca93f4a7443689bb5ee7a48b",
+      "bytes": 3028,
+      "derived": true
+    },
+    {
+      "path": "pcap/v1/firefox/stable/win64/161.0.pcapng",
+      "sha256": "653f36f62e7efbd854c887683eaedb1e731edd8d374aec97484c12e63b9cb645",
       "bytes": 3028,
       "derived": true
     },
@@ -3120,6 +3336,12 @@
       "derived": false
     },
     {
+      "path": "raw/v1/chrome/stable/linux64/159.0.8154.58.hello.hex",
+      "sha256": "b9338f66c05e885c13da341cdd4f95e4887a46ea9a8a2a0f7651c9911b32a8f1",
+      "bytes": 3926,
+      "derived": false
+    },
+    {
       "path": "raw/v1/chrome/stable/win64/151.0.7922.174.hello.hex",
       "sha256": "7cbfa8debfcc555461c806d9177b0885a1dfb08790bfa248d97d8ccc7f6d8a99",
       "bytes": 3542,
@@ -3198,6 +3420,12 @@
       "derived": false
     },
     {
+      "path": "raw/v1/chrome/stable/win64/159.0.8154.59.hello.hex",
+      "sha256": "fd33fba34a314e53b4b51a627d1d34f6b69420027155735d6a52a93a24d4ed68",
+      "bytes": 3862,
+      "derived": false
+    },
+    {
       "path": "raw/v1/chromium/stable/linux64/152.0.7977.75.hello.hex",
       "sha256": "c1fb274c710983a77db8048f7b63b1db81818a4b9ca4297f4990d2d5fbda777e",
       "bytes": 3902,
@@ -3258,6 +3486,12 @@
       "derived": false
     },
     {
+      "path": "raw/v1/firefox/stable/linux64/161.0.hello.hex",
+      "sha256": "f8d05f9caea16005d75ebeeb6f2f66c91af452c6e0c740d31d8e1b5c0a10716a",
+      "bytes": 3738,
+      "derived": false
+    },
+    {
       "path": "raw/v1/firefox/stable/win64/154.0.1.hello.hex",
       "sha256": "e9728399e4e7c52c62da9696882c3b2335e036d05815a9dd4dfede1c92437541",
       "bytes": 3744,
@@ -3290,6 +3524,12 @@
     {
       "path": "raw/v1/firefox/stable/win64/160.0.hello.hex",
       "sha256": "4a3f0b11103e6743cb26b5d554dcec715e985af7e2e6b5812724f3cb2d3a2592",
+      "bytes": 3738,
+      "derived": false
+    },
+    {
+      "path": "raw/v1/firefox/stable/win64/161.0.hello.hex",
+      "sha256": "3151ebd4386fb9a1015ae338aeed936f58c1d6ca1d731dda64c7eb83f550c75a",
       "bytes": 3738,
       "derived": false
     },
@@ -3924,9 +4164,45 @@
       "derived": true
     },
     {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "ce1bcbe97f077c979a82202a9e53e6fe097bc0e37a1acc629a47f31776becf52",
+      "bytes": 9,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.58/linux64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.58/linux64/navigate.txt",
+      "sha256": "6b133d39c5c555d1042c8b62ed6d0beb3edd2f2794a7432e0b629bf9b5f4fec2",
+      "bytes": 14,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "10e3bb004763d306f2d3418d5678fbf79c0b04ecacfadf95f427fecf08903b68",
+      "bytes": 7,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.59/win64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/chrome/stable/159.0.8154.59/win64/navigate.txt",
+      "sha256": "6b133d39c5c555d1042c8b62ed6d0beb3edd2f2794a7432e0b629bf9b5f4fec2",
+      "bytes": 14,
+      "derived": true
+    },
+    {
       "path": "routes/accept-language/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -4290,9 +4566,39 @@
       "derived": true
     },
     {
+      "path": "routes/accept-language/firefox/stable/161.0/index.txt",
+      "sha256": "24ce82d9705a136e3b456f177bba73fea1960d1dae87d246addc9446fcad2c9a",
+      "bytes": 16,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/firefox/stable/161.0/linux64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/firefox/stable/161.0/linux64/navigate.txt",
+      "sha256": "6b133d39c5c555d1042c8b62ed6d0beb3edd2f2794a7432e0b629bf9b5f4fec2",
+      "bytes": 14,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/firefox/stable/161.0/win64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/accept-language/firefox/stable/161.0/win64/navigate.txt",
+      "sha256": "6b133d39c5c555d1042c8b62ed6d0beb3edd2f2794a7432e0b629bf9b5f4fec2",
+      "bytes": 14,
+      "derived": true
+    },
+    {
       "path": "routes/accept-language/firefox/stable/index.txt",
-      "sha256": "13860cd25c0ac9a96722e18202b0fd366b10f3d13d0dd8fd4fc476c3b880f1f6",
-      "bytes": 63,
+      "sha256": "a4bf1e8506e0a1db83fd8930a1afa009195ae39f733823f465038cc3ac8ad72b",
+      "bytes": 70,
       "derived": true
     },
     {
@@ -4746,9 +5052,33 @@
       "derived": true
     },
     {
+      "path": "routes/alpn/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "08cc6c1573c3659a4f7999fc618df793bfabd8a2530ff03cdacb44f5a7d45d8a",
+      "bytes": 17,
+      "derived": true
+    },
+    {
+      "path": "routes/alpn/chrome/stable/159.0.8154.58/linux64.list.txt",
+      "sha256": "f922ee8146071813c94038689cdced3bc1a4a7ff0d40887b1ede7246949c1114",
+      "bytes": 12,
+      "derived": true
+    },
+    {
+      "path": "routes/alpn/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "2c85d356a01dc1d18af3a1802b4d94a48e4e92cce048572026d821fe47058ece",
+      "bytes": 15,
+      "derived": true
+    },
+    {
+      "path": "routes/alpn/chrome/stable/159.0.8154.59/win64.list.txt",
+      "sha256": "f922ee8146071813c94038689cdced3bc1a4a7ff0d40887b1ede7246949c1114",
+      "bytes": 12,
+      "derived": true
+    },
+    {
       "path": "routes/alpn/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -4992,9 +5322,27 @@
       "derived": true
     },
     {
+      "path": "routes/alpn/firefox/stable/161.0/index.txt",
+      "sha256": "43483f4e4a1d8a0917fdd26eb8787e2988bd07c0a224e2d3eed34c53ca2dc925",
+      "bytes": 32,
+      "derived": true
+    },
+    {
+      "path": "routes/alpn/firefox/stable/161.0/linux64.list.txt",
+      "sha256": "f922ee8146071813c94038689cdced3bc1a4a7ff0d40887b1ede7246949c1114",
+      "bytes": 12,
+      "derived": true
+    },
+    {
+      "path": "routes/alpn/firefox/stable/161.0/win64.list.txt",
+      "sha256": "f922ee8146071813c94038689cdced3bc1a4a7ff0d40887b1ede7246949c1114",
+      "bytes": 12,
+      "derived": true
+    },
+    {
       "path": "routes/alpn/firefox/stable/index.txt",
-      "sha256": "13860cd25c0ac9a96722e18202b0fd366b10f3d13d0dd8fd4fc476c3b880f1f6",
-      "bytes": 63,
+      "sha256": "a4bf1e8506e0a1db83fd8930a1afa009195ae39f733823f465038cc3ac8ad72b",
+      "bytes": 70,
       "derived": true
     },
     {
@@ -5436,9 +5784,33 @@
       "derived": true
     },
     {
+      "path": "routes/client-hello-hex/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "3d5c53b59d204dc6fee6bc2851dce674bbf124a5c84b29e93d15f03d887c2f65",
+      "bytes": 12,
+      "derived": true
+    },
+    {
+      "path": "routes/client-hello-hex/chrome/stable/159.0.8154.58/linux64.txt",
+      "sha256": "b9338f66c05e885c13da341cdd4f95e4887a46ea9a8a2a0f7651c9911b32a8f1",
+      "bytes": 3926,
+      "derived": true
+    },
+    {
+      "path": "routes/client-hello-hex/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "b34a8b1c3a8d399a4d359dfa1b39e18b77d23399b7f0d92abcb75a2b48c95a5f",
+      "bytes": 10,
+      "derived": true
+    },
+    {
+      "path": "routes/client-hello-hex/chrome/stable/159.0.8154.59/win64.txt",
+      "sha256": "fd33fba34a314e53b4b51a627d1d34f6b69420027155735d6a52a93a24d4ed68",
+      "bytes": 3862,
+      "derived": true
+    },
+    {
       "path": "routes/client-hello-hex/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -5449,14 +5821,14 @@
     },
     {
       "path": "routes/client-hello-hex/chrome/stable/latest/linux64.txt",
-      "sha256": "f81fe6dcbecfd5d30db8d11f7e4d3036557bc542c815294351bf8d015d94813d",
-      "bytes": 3862,
+      "sha256": "b9338f66c05e885c13da341cdd4f95e4887a46ea9a8a2a0f7651c9911b32a8f1",
+      "bytes": 3926,
       "derived": true
     },
     {
       "path": "routes/client-hello-hex/chrome/stable/latest/win64.txt",
-      "sha256": "e8f0f8a2437b3cc9989ddbed7997f53dd1363a9694368c0a622d21dd99609a1b",
-      "bytes": 3990,
+      "sha256": "fd33fba34a314e53b4b51a627d1d34f6b69420027155735d6a52a93a24d4ed68",
+      "bytes": 3862,
       "derived": true
     },
     {
@@ -5682,9 +6054,27 @@
       "derived": true
     },
     {
+      "path": "routes/client-hello-hex/firefox/stable/161.0/index.txt",
+      "sha256": "b99e5899b2221dbcac76c3042cabff9667ae96bebf47e9998737a7370f11f43e",
+      "bytes": 22,
+      "derived": true
+    },
+    {
+      "path": "routes/client-hello-hex/firefox/stable/161.0/linux64.txt",
+      "sha256": "f8d05f9caea16005d75ebeeb6f2f66c91af452c6e0c740d31d8e1b5c0a10716a",
+      "bytes": 3738,
+      "derived": true
+    },
+    {
+      "path": "routes/client-hello-hex/firefox/stable/161.0/win64.txt",
+      "sha256": "3151ebd4386fb9a1015ae338aeed936f58c1d6ca1d731dda64c7eb83f550c75a",
+      "bytes": 3738,
+      "derived": true
+    },
+    {
       "path": "routes/client-hello-hex/firefox/stable/index.txt",
-      "sha256": "13860cd25c0ac9a96722e18202b0fd366b10f3d13d0dd8fd4fc476c3b880f1f6",
-      "bytes": 63,
+      "sha256": "a4bf1e8506e0a1db83fd8930a1afa009195ae39f733823f465038cc3ac8ad72b",
+      "bytes": 70,
       "derived": true
     },
     {
@@ -5695,13 +6085,13 @@
     },
     {
       "path": "routes/client-hello-hex/firefox/stable/latest/linux64.txt",
-      "sha256": "921374f818e23e7c197d0890027e1a5b4a23a30545c6ef4f10ea6d17972c24f6",
+      "sha256": "f8d05f9caea16005d75ebeeb6f2f66c91af452c6e0c740d31d8e1b5c0a10716a",
       "bytes": 3738,
       "derived": true
     },
     {
       "path": "routes/client-hello-hex/firefox/stable/latest/win64.txt",
-      "sha256": "4a3f0b11103e6743cb26b5d554dcec715e985af7e2e6b5812724f3cb2d3a2592",
+      "sha256": "3151ebd4386fb9a1015ae338aeed936f58c1d6ca1d731dda64c7eb83f550c75a",
       "bytes": 3738,
       "derived": true
     },
@@ -6342,9 +6732,45 @@
       "derived": true
     },
     {
+      "path": "routes/header-order/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "ce1bcbe97f077c979a82202a9e53e6fe097bc0e37a1acc629a47f31776becf52",
+      "bytes": 9,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/chrome/stable/159.0.8154.58/linux64/index.txt",
+      "sha256": "051a465f8178bb1e32e4586605cb519d07297a748ff8050ca69f471c7f4094ff",
+      "bytes": 18,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/chrome/stable/159.0.8154.58/linux64/navigate.list.txt",
+      "sha256": "29ef6a3b82d6e0ef4599d936b293bf0f899e8d9c75d9fc91a9e0bfcab5dc14a9",
+      "bytes": 191,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "10e3bb004763d306f2d3418d5678fbf79c0b04ecacfadf95f427fecf08903b68",
+      "bytes": 7,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/chrome/stable/159.0.8154.59/win64/index.txt",
+      "sha256": "051a465f8178bb1e32e4586605cb519d07297a748ff8050ca69f471c7f4094ff",
+      "bytes": 18,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/chrome/stable/159.0.8154.59/win64/navigate.list.txt",
+      "sha256": "29ef6a3b82d6e0ef4599d936b293bf0f899e8d9c75d9fc91a9e0bfcab5dc14a9",
+      "bytes": 191,
+      "derived": true
+    },
+    {
       "path": "routes/header-order/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -6708,9 +7134,39 @@
       "derived": true
     },
     {
+      "path": "routes/header-order/firefox/stable/161.0/index.txt",
+      "sha256": "24ce82d9705a136e3b456f177bba73fea1960d1dae87d246addc9446fcad2c9a",
+      "bytes": 16,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/firefox/stable/161.0/linux64/index.txt",
+      "sha256": "051a465f8178bb1e32e4586605cb519d07297a748ff8050ca69f471c7f4094ff",
+      "bytes": 18,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/firefox/stable/161.0/linux64/navigate.list.txt",
+      "sha256": "795f2e97e073b979087beda3c867b7a36deacc6177ff52290d060f0a0229a638",
+      "bytes": 148,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/firefox/stable/161.0/win64/index.txt",
+      "sha256": "051a465f8178bb1e32e4586605cb519d07297a748ff8050ca69f471c7f4094ff",
+      "bytes": 18,
+      "derived": true
+    },
+    {
+      "path": "routes/header-order/firefox/stable/161.0/win64/navigate.list.txt",
+      "sha256": "795f2e97e073b979087beda3c867b7a36deacc6177ff52290d060f0a0229a638",
+      "bytes": 148,
+      "derived": true
+    },
+    {
       "path": "routes/header-order/firefox/stable/index.txt",
-      "sha256": "13860cd25c0ac9a96722e18202b0fd366b10f3d13d0dd8fd4fc476c3b880f1f6",
-      "bytes": 63,
+      "sha256": "a4bf1e8506e0a1db83fd8930a1afa009195ae39f733823f465038cc3ac8ad72b",
+      "bytes": 70,
       "derived": true
     },
     {
@@ -6757,8 +7213,8 @@
     },
     {
       "path": "routes/routes.json",
-      "sha256": "1f96f49e2c7409beedba81693c80d6ca36fc7c8f571a0c53395869b0556546b9",
-      "bytes": 330877,
+      "sha256": "408355f8e45eb249120041e3a7c6e7420d162bbe67174c41ec5d01a024eef16f",
+      "bytes": 353075,
       "derived": true
     },
     {
@@ -7392,9 +7848,45 @@
       "derived": true
     },
     {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "ce1bcbe97f077c979a82202a9e53e6fe097bc0e37a1acc629a47f31776becf52",
+      "bytes": 9,
+      "derived": true
+    },
+    {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.58/linux64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.58/linux64/navigate.txt",
+      "sha256": "85695a3392502f7c52b77003e9872c7badd5b13ff8b7e3514f5897580129df5a",
+      "bytes": 64,
+      "derived": true
+    },
+    {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "10e3bb004763d306f2d3418d5678fbf79c0b04ecacfadf95f427fecf08903b68",
+      "bytes": 7,
+      "derived": true
+    },
+    {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.59/win64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/sec-ch-ua/chrome/stable/159.0.8154.59/win64/navigate.txt",
+      "sha256": "85695a3392502f7c52b77003e9872c7badd5b13ff8b7e3514f5897580129df5a",
+      "bytes": 64,
+      "derived": true
+    },
+    {
       "path": "routes/sec-ch-ua/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -7411,8 +7903,8 @@
     },
     {
       "path": "routes/sec-ch-ua/chrome/stable/latest/linux64/navigate.txt",
-      "sha256": "183387b7c83a2892bf61e94f30230c75b67224995a8299e8ded41c20cef1c54c",
-      "bytes": 65,
+      "sha256": "85695a3392502f7c52b77003e9872c7badd5b13ff8b7e3514f5897580129df5a",
+      "bytes": 64,
       "derived": true
     },
     {
@@ -7423,8 +7915,8 @@
     },
     {
       "path": "routes/sec-ch-ua/chrome/stable/latest/win64/navigate.txt",
-      "sha256": "183387b7c83a2892bf61e94f30230c75b67224995a8299e8ded41c20cef1c54c",
-      "bytes": 65,
+      "sha256": "85695a3392502f7c52b77003e9872c7badd5b13ff8b7e3514f5897580129df5a",
+      "bytes": 64,
       "derived": true
     },
     {
@@ -8214,9 +8706,45 @@
       "derived": true
     },
     {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.58/index.txt",
+      "sha256": "ce1bcbe97f077c979a82202a9e53e6fe097bc0e37a1acc629a47f31776becf52",
+      "bytes": 9,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.58/linux64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.58/linux64/navigate.txt",
+      "sha256": "c2d7eb0d99e2e1ab3169dc246bf0c1199e773424bd4203fdfb495ed4c477719e",
+      "bytes": 101,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.59/index.txt",
+      "sha256": "10e3bb004763d306f2d3418d5678fbf79c0b04ecacfadf95f427fecf08903b68",
+      "bytes": 7,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.59/win64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/chrome/stable/159.0.8154.59/win64/navigate.txt",
+      "sha256": "20512c94cc201a32f11ab896e8577a153810a7580da4a237a68fcea69117088f",
+      "bytes": 111,
+      "derived": true
+    },
+    {
       "path": "routes/user-agent/chrome/stable/index.txt",
-      "sha256": "7c6733e9b8ac2fa0a195b192cebb1215407038f71b3eb07ba78bd709866dcd1f",
-      "bytes": 402,
+      "sha256": "0fa106bf0f2605dc8d59a22a1cae84bb62b640f67750787310abc1a9a693c36b",
+      "bytes": 432,
       "derived": true
     },
     {
@@ -8233,7 +8761,7 @@
     },
     {
       "path": "routes/user-agent/chrome/stable/latest/linux64/navigate.txt",
-      "sha256": "e066ad385e9699b449b5999276adcaa2c365e14188c434e2d1aa3898db294069",
+      "sha256": "c2d7eb0d99e2e1ab3169dc246bf0c1199e773424bd4203fdfb495ed4c477719e",
       "bytes": 101,
       "derived": true
     },
@@ -8245,7 +8773,7 @@
     },
     {
       "path": "routes/user-agent/chrome/stable/latest/win64/navigate.txt",
-      "sha256": "1ccfb9908f431464f96ae60ba2c45a45783d15ccba913a1d21b66184b714f9ef",
+      "sha256": "20512c94cc201a32f11ab896e8577a153810a7580da4a237a68fcea69117088f",
       "bytes": 111,
       "derived": true
     },
@@ -8580,9 +9108,39 @@
       "derived": true
     },
     {
+      "path": "routes/user-agent/firefox/stable/161.0/index.txt",
+      "sha256": "24ce82d9705a136e3b456f177bba73fea1960d1dae87d246addc9446fcad2c9a",
+      "bytes": 16,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/firefox/stable/161.0/linux64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/firefox/stable/161.0/linux64/navigate.txt",
+      "sha256": "24d528741412d8e54fefbcdf163c2e456f68d27066b5876b09f4bcab6e179bb3",
+      "bytes": 70,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/firefox/stable/161.0/win64/index.txt",
+      "sha256": "0b42f4b44a5050a51fbbd4f6f0290b246fe9f6a17f9453a6393f25f821a7575d",
+      "bytes": 13,
+      "derived": true
+    },
+    {
+      "path": "routes/user-agent/firefox/stable/161.0/win64/navigate.txt",
+      "sha256": "9cb36cb49aa0f7b3b2791f82c9a2bbb5eb982aaa0abbc1f6c9d6f142b7eb8698",
+      "bytes": 80,
+      "derived": true
+    },
+    {
       "path": "routes/user-agent/firefox/stable/index.txt",
-      "sha256": "13860cd25c0ac9a96722e18202b0fd366b10f3d13d0dd8fd4fc476c3b880f1f6",
-      "bytes": 63,
+      "sha256": "a4bf1e8506e0a1db83fd8930a1afa009195ae39f733823f465038cc3ac8ad72b",
+      "bytes": 70,
       "derived": true
     },
     {
@@ -8599,7 +9157,7 @@
     },
     {
       "path": "routes/user-agent/firefox/stable/latest/linux64/navigate.txt",
-      "sha256": "1cdcb1f655f5adf0abd1de6e8733ccbe362155144731d306d6da6ebb7ca50eb3",
+      "sha256": "24d528741412d8e54fefbcdf163c2e456f68d27066b5876b09f4bcab6e179bb3",
       "bytes": 70,
       "derived": true
     },
@@ -8611,7 +9169,7 @@
     },
     {
       "path": "routes/user-agent/firefox/stable/latest/win64/navigate.txt",
-      "sha256": "4e224c69596a85dd296511ce456d1ef1454786a8b89cb0f43bac7d6bbefe748a",
+      "sha256": "9cb36cb49aa0f7b3b2791f82c9a2bbb5eb982aaa0abbc1f6c9d6f142b7eb8698",
       "bytes": 80,
       "derived": true
     },
@@ -8623,8 +9181,8 @@
     },
     {
       "path": "vectors/ja4/v1.json",
-      "sha256": "32bf767b058d4205632874e278bf2d9829ba9dd1b37617d389cca6114659b800",
-      "bytes": 38727,
+      "sha256": "af76222f24986c83f0768c8a6e765c4aa66dec28066a423a9eda22c22fd12f16",
+      "bytes": 41435,
       "derived": true
     }
   ]
