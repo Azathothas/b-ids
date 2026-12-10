@@ -109,6 +109,27 @@
       }
     },
     {
+      "id": "chrome-159.0.8154.59-linux64-for-testing",
+      "browser": "Chrome",
+      "version": "159.0.8154.59",
+      "channel": "for-testing",
+      "platform": "linux64",
+      "captured_at": "2026-12-10T23:02:45Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/for-testing/linux64/159.0.8154.59.json",
+        "sha256": "98c5c8e2b6fb989883b83999d00c844706d6f9cc6af979a66bea1f3b0017e139",
+        "bytes": 17118
+      },
+      "hello": {
+        "path": "raw/v1/chrome/for-testing/linux64/159.0.8154.59.hello.hex",
+        "sha256": "ed78ff51ac1b4464a272a24c7edfb82f6b335c8999029e0d7eeedaf0ab7ae661",
+        "bytes": 4002
+      }
+    },
+    {
       "id": "chrome-151.0.7922.76-win64-for-testing",
       "browser": "Chrome",
       "version": "151.0.7922.76",
@@ -211,6 +232,27 @@
         "path": "raw/v1/chrome/for-testing/win64/156.0.8078.73.hello.hex",
         "sha256": "ff00df551d1cff22c645fc7bf2701b7d1c799c0aeb2a9b4ee1ac744b571aaf75",
         "bytes": 3938
+      }
+    },
+    {
+      "id": "chrome-159.0.8154.59-win64-for-testing",
+      "browser": "Chrome",
+      "version": "159.0.8154.59",
+      "channel": "for-testing",
+      "platform": "win64",
+      "captured_at": "2026-12-10T23:03:18Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/for-testing/win64/159.0.8154.59.json",
+        "sha256": "793937ef11b0961905eda6b472218449d22ff06bb991c828d0efd03e281c2d75",
+        "bytes": 16778
+      },
+      "hello": {
+        "path": "raw/v1/chrome/for-testing/win64/159.0.8154.59.hello.hex",
+        "sha256": "da7fe139457ad10e1c945597b16c803dcdb96a6a4c9b4d5c5db039c73d8c6ef8",
+        "bytes": 3810
       }
     },
     {
@@ -903,6 +945,27 @@
       "hello": {
         "path": "raw/v1/edge/stable/linux64/155.0.4283.62.hello.hex",
         "sha256": "b9a4391819390ad80b4052de1a324851839138fa3739bfbd876c2cc85dda85e2",
+        "bytes": 3546
+      }
+    },
+    {
+      "id": "edge-159.0.4402.55-linux64-stable",
+      "browser": "Edge",
+      "version": "159.0.4402.55",
+      "channel": "stable",
+      "platform": "linux64",
+      "captured_at": "2026-12-10T23:04:09Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/edge/stable/linux64/159.0.4402.55.json",
+        "sha256": "3af2df2881e034338a6ec7494999965d4512bcd4ac44f6ffb162ee25f4bf09f2",
+        "bytes": 16181
+      },
+      "hello": {
+        "path": "raw/v1/edge/stable/linux64/159.0.4402.55.hello.hex",
+        "sha256": "fee60262da27d5d6b5574b1e97c22c5e25741f50415da2b568dbdc14cca8138d",
         "bytes": 3546
       }
     },
