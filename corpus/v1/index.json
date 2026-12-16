@@ -487,6 +487,27 @@
       }
     },
     {
+      "id": "chrome-159.0.8154.107-linux64-stable",
+      "browser": "Chrome",
+      "version": "159.0.8154.107",
+      "channel": "stable",
+      "platform": "linux64",
+      "captured_at": "2026-12-16T16:00:24Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/stable/linux64/159.0.8154.107.json",
+        "sha256": "5ee4441ea01fa4a662da0a263de71191bcb60554a8d62599afe418ca26eb40a9",
+        "bytes": 16951
+      },
+      "hello": {
+        "path": "raw/v1/chrome/stable/linux64/159.0.8154.107.hello.hex",
+        "sha256": "a3e8588fb6de90ef9b70f74407d51aff3dfb86497c9208480aa76944f7d87cc5",
+        "bytes": 3926
+      }
+    },
+    {
       "id": "chrome-159.0.8154.58-linux64-stable",
       "browser": "Chrome",
       "version": "159.0.8154.58",
@@ -778,6 +799,27 @@
         "path": "raw/v1/chrome/stable/win64/158.0.8127.37.hello.hex",
         "sha256": "f2311a00ab0cf1486da314f4f6f41a3501384a9b2140f6e32167424285e2781c",
         "bytes": 3990
+      }
+    },
+    {
+      "id": "chrome-159.0.8154.108-win64-stable",
+      "browser": "Chrome",
+      "version": "159.0.8154.108",
+      "channel": "stable",
+      "platform": "win64",
+      "captured_at": "2026-12-16T16:01:34Z",
+      "trust": "spki-pin",
+      "supersedes": null,
+      "draft": false,
+      "profile": {
+        "path": "corpus/v1/chrome/stable/win64/159.0.8154.108.json",
+        "sha256": "0b691aba35c9f127f6b065c5600c6d1bac6c009fc3e6a1d400c631b33b75653d",
+        "bytes": 16751
+      },
+      "hello": {
+        "path": "raw/v1/chrome/stable/win64/159.0.8154.108.hello.hex",
+        "sha256": "918782185f691d36dcdef11fd912dbf0572b3f32f8e747cb18413543bf1d7259",
+        "bytes": 3798
       }
     },
     {
